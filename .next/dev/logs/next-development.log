@@ -1,0 +1,29 @@
+[00:00:01.860] Server  LOG      ✓ Ready in 1239ms
+[00:00:12.620] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:38.902] Browser LOG     API Request: {"data":"{\"email\":\"ayanit@gmail.com\",\"password\":\"Password\",\"role\":\"ADMIN\"}","headers":{"Content-Type":"application/json"},"method":"POST","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/user-management/login"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/sales"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/appointments"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/tests"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/expenses"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/products"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/purchases"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/sales"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/appointments"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/tests"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/appointments"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/products"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/appointments"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/sales"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/appointments"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/tests"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/expenses"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/products"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/purchases"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/sales"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/appointments"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/tests"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/appointments"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/products"}
+[00:00:43.362] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/appointments"}
+[00:01:02.399] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/products"}
+[00:01:02.399] Browser LOG     API Request: {"data":null,"headers":{},"method":"GET","params":null,"sendingFormData":false,"url":"http://localhost:8080/api/products"}

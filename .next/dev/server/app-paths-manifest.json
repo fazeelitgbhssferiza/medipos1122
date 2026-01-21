@@ -1,0 +1,6 @@
+{
+  "/AdminDashboard/page": "app/AdminDashboard/page.js",
+  "/AdminDashboard/pos/page": "app/AdminDashboard/pos/page.js",
+  "/auth/login/page": "app/auth/login/page.js",
+  "/page": "app/page.js"
+}
